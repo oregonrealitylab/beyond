@@ -16,6 +16,7 @@ metaInfo:
   lensName: Untitled
   lensDescriptors:
     - AI_MUTATED
+    - GEN_AI_ICON
   lensApplicableContext:
     - live_camera
     - reply_camera
@@ -26,7 +27,7 @@ metaInfo:
   lensClientCompatibilities:
     - Spectacles
   platformBundlesEnabled: false
-  iconHash: ""
+  iconHash: 7492bd101ab32210fcf4c231f78e2c0f
   videoPreviewHash: ""
   localizationsHash: ""
   fromTemplateName: Spectacles
@@ -47,8 +48,8 @@ metaInfo:
     build: 0
   documentId: 22e6b4e0-6903-49ed-8942-abfa163c734f
   originalDocumentId: 4492aa5f-47e4-4abe-9643-7d6f708b0869
-  packageId: ""
-  packageVersion: ""
+  packageId: com.beyond.untitled
+  packageVersion: 0.1.1
   spkPrivilegeLevel: Generic
   gluboEnabled: false
 targetPlatform: Spectacles
