@@ -1,8 +1,29 @@
 - !<AssetImportMetadata/29b81ada-46d9-4df6-be5a-9f3587325c69>
   ImportedAssetIds:
-    {}
+    042455e3-f10d-4e61-bd5d-bb7f010cb8cd: !<reference> cd1bd05a-4077-4813-b3a7-b83608517a65
+    d68ea063-4eb1-4752-8d8c-b191b95b5837: !<reference> 20a687dd-9594-439b-8c9d-62adf9920436
+    8b0b358d-00ec-422b-8b20-24544ee564fc: !<reference> 02528ab8-bb44-4a65-b164-606990a0ec35
+    b8fdc63d-6204-4af6-84af-0cde62285253: !<reference> 2fc1f5fb-efcd-4024-ab66-094961e141fd
+    ee835c73-427d-459c-999a-2f9c12ba7f1f: !<reference> c8a278c5-625e-4c10-8273-96102be05e7b
+    e6d4b2f2-a998-4b97-a2e2-fea58ff87270: !<reference> 94f04e90-4fcf-4374-9258-8d8f5267538d
+    2b60dd8f-a058-4ee3-92ec-a692755296ff: !<reference> 9d285799-05d9-4e74-a6b9-e0d1a0b75201
+    0767c1b9-fa53-4e1f-ac6b-f1431defa7c3: !<reference> 2b2d6f87-9665-43e6-ae36-8d70e6371fae
+    e2955f19-31b9-49fd-a0cc-8fc61b9b171d: !<reference> deb6c4b3-d6de-4ace-89f2-e8d0e7240375
+    adfac75c-ee3a-486e-8af8-5bcafeee21aa: !<reference> f80e1c2b-4f18-4523-ad26-220aa3ced1ea
+    57b3cdf9-528b-4014-9bde-c6d56e092ce7: !<reference> 5b954d0e-4bdb-4a56-a7c2-ee5b3d6dbd09
+    6814cc1b-1801-4fd6-bea6-a2b39b4145be: !<reference> 2e510502-ba4d-4404-bd4d-56ebcec76a11
+    dc501434-4db5-4779-a0f7-5b12bba6a048: !<reference> 726c2e53-8ae7-4af0-9b89-132add298a25
+    1d9698b0-5d89-4a22-9ff8-b48aca481841: !<reference> 7ab519f9-6718-43aa-8cde-c4be13403b69
+    2a218bcb-675f-4cb1-8cfb-cf6dfe6faf94: !<reference> cfc18eae-e423-485c-a0d0-a5bf370a59c4
+    1a094a33-403b-40c3-81f9-1fa8982c4e39: !<reference> 4f7de086-2bc8-4cde-9d90-3049d9d05f88
+    307fcfbf-6476-49ba-8b9f-349bd3b03ced: !<reference> 6e4f5cd8-b272-4f7d-8cbf-3b142e753267
+    05eb2c6e-6df7-4671-83b6-8446e34fb6f9: !<reference> a9c97ec8-0f33-4dec-afc2-0044be8e0de5
+    a46a75fc-35ad-4440-8128-604f9f3045b7: !<reference> 7efab0a1-d392-489d-9e5f-7cef05fac5c5
+    da218123-9fc6-415b-99ce-5116767a0906: !<reference> 6f7aae43-0ef5-41a2-8b20-bf6405b6138d
+    25cc8d0a-e79e-4695-978f-6ee87c459af1: !<reference> d62f1321-09ef-4513-9bd5-3df35ae113d7
+    b6d97523-89e0-4f03-b36d-bff5e29c4127: !<reference> d3cbd3bb-168f-46f1-a4e9-9064191cae3b
   ImporterName: NativePackageImporter
-  PrimaryAsset: !<reference> 042455e3-f10d-4e61-bd5d-bb7f010cb8cd
+  PrimaryAsset: !<reference> cd1bd05a-4077-4813-b3a7-b83608517a65
   PackageType: PackedNativePackageRoot
   LegacyPackagePolicy: ~
   ExtraData:
