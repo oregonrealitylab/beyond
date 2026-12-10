@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "rev": 2,
+  "ideas": [],
+  "talk": [
+    {
+      "id": "9b740ea8",
+      "ts": 1796904319549,
+      "role": "system",
+      "by": null,
+      "text": "Danny P plans now."
+    }
+  ],
+  "manager": {
+    "peerId": "7980da28f611",
+    "name": "Danny P",
+    "color": "#FF5C8A"
+  },
+  "status": "ideas",
+  "tasks": [],
+  "notes": [],
+  "source": null,
+  "draftedAt": 0,
+  "sentAt": 0,
+  "ratings": null,
+  "guide": null,
+  "ask": null
+}
