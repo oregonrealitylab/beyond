@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/4cdf3c02-74fd-4b9e-acd6-e3bc638d5061>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 73bf6b78-084e-4ddb-b8c9-5dd081486900
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 73bf6b78-084e-4ddb-b8c9-5dd081486900
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 904c0daa-3900-4035-a38f-48091d033bef
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/904c0daa-3900-4035-a38f-48091d033bef>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 01c365ef-5221-4498-a5a3-565fffc995de
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    apiKey: false
+    appleHead: false
+    detector: false
+    fingertipCap: false
+    minScore: false
+    model: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - apiKey: ""
+      model: gemini-3.5-flash-lite
+      appleHead: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      fingertipCap: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      detector: !<reference.MLAsset> 00000000-0000-0000-0000-000000000000
+      minScore: 0.120000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string apiKey {"hint":"Google AI Studio API key. Stored in the scene and the built Lens: never publish this build."}'
+    - '// @input string model = "gemini-3.5-flash-lite" {"hint":"Gemini model id, e.g. gemini-3.5-flash-lite"}'
+    - '// @input SceneObject appleHead {"hint":"Apple shown on the tracked face once a bite is confirmed"}'
+    - '// @input SceneObject fingertipCap {"hint":"Glowing cap copied onto all ten fingertips while the apple is bitten"}'
+    - '// @input Asset.MLAsset detector {"hint":"On-device food detector for per-frame tracking. Without it, position comes from Gemini only."}'
+    - '// @input float minScore = 0.12 {"hint":"Minimum detector score (0-1) to count as the apple"}'
