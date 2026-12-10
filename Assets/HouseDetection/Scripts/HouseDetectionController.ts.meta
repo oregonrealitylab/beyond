@@ -1,0 +1,71 @@
+- !<AssetImportMetadata/eae0c4f0-3e7d-4399-ad33-cd23085fbff9>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 21518874-29f6-4546-b941-b639db4f7c20
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 21518874-29f6-4546-b941-b639db4f7c20
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cd0541ca-b32b-450a-9ea5-33064736756e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cd0541ca-b32b-450a-9ea5-33064736756e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 2b042d7a-4e99-4ada-8356-5f25bf1aafdc
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    confidenceThreshold: false
+    debugLogs: false
+    model: false
+    nmsThreshold: false
+    smoothing: false
+    square: false
+    squareDistanceCm: false
+    topK: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - model: !<reference.MLAsset> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      square: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      confidenceThreshold: 0.500000
+      nmsThreshold: 0.450000
+      topK: !<float> 1.000000
+      squareDistanceCm: !<float> 100.000000
+      smoothing: 0.500000
+      debugLogs: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.MLAsset model {"hint":"house_detection.onnx"}'
+    - '// @input SceneObject cameraObject {"hint":"Main camera object; the square is parented to it"}'
+    - '// @input SceneObject square {"hint":"Square object shown over the detection (a plane mesh, 1x1 unit)"}'
+    - '// @input float confidenceThreshold = 0.5 {"hint":"Minimum score to accept a detection"}'
+    - '// @input float nmsThreshold = 0.45 {"hint":"Overlap threshold for non-max suppression"}'
+    - '// @input float topK = 1 {"hint":"Keep only this many detections (1 = strongest only)"}'
+    - '// @input float squareDistanceCm = 100 {"hint":"Distance in cm in front of the camera where the square is drawn"}'
+    - '// @input float smoothing = 0.5 {"hint":"Smoothing 0..0.95 (higher = steadier, slower)"}'
+    - '// @input bool debugLogs = true {"hint":"Log model input/output names and best score once per second"}'
